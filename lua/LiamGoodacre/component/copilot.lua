@@ -1,5 +1,8 @@
 local M = {}
 
+M.disabled = true
+
+
 M.before_load = function()
   vim.g.copilot_enabled = false
   vim.g.copilot_no_tab_map = true
